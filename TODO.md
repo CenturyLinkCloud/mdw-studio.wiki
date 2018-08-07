@@ -1,0 +1,11 @@
+In rough priority order (top to bottom)
+ - new package
+ - new process
+ - task editor
+ - refresh cache action
+ - copy/paste in canvas
+ - right-click menu in canvas
+ - undo
+ - rename process should reflect if open
+ - accept package.json files
+ - launch process?
