@@ -1,11 +1,12 @@
 In rough priority order (top to bottom)
- - new package
- - new process
  - task editor
  - refresh cache action
- - copy/paste in canvas
  - right-click menu in canvas
  - undo
  - rename process should reflect if open
  - accept package.json files
- - launch process?
+ - launch process
+ - view instances in MDWHub
+ - kotlin script [editor issue](https://discuss.kotlinlang.org/t/idea-plugin-editor-on-light-virtualfile/8574)
+ - process/asset version select
+ - version control "revert" takes x 2
