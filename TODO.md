@@ -1,12 +1,12 @@
 In rough priority order (top to bottom)
  - task editor
+ - process/asset version select
  - refresh cache action
  - right-click menu in canvas
+ - view instances in MDWHub
  - undo
  - rename process should reflect if open
- - accept package.json files
  - launch process
- - view instances in MDWHub
  - kotlin script [editor issue](https://discuss.kotlinlang.org/t/idea-plugin-editor-on-light-virtualfile/8574)
- - process/asset version select
+ - accept package.json files
  - version control "revert" takes x 2
