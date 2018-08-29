@@ -6,7 +6,3 @@ In rough priority order (top to bottom)
  - view instances in MDWHub
  - undo
  - rename process should reflect if open
- - launch process
- - kotlin script [editor issue](https://discuss.kotlinlang.org/t/idea-plugin-editor-on-light-virtualfile/8574)
- - accept package.json files
- - version control "revert" takes x 2
