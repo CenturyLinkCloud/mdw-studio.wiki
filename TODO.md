@@ -1,5 +1,4 @@
 In rough priority order (top to bottom)
- - running `mdw update` with studio open increments package versions many times
  - process/asset version select
  - activity definition tab implementor select
  - right-click menu in canvas
